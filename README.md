@@ -1,16 +1,60 @@
-## Hi there 👋
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VelasAqua | La luz del océano</title>
+<link rel="stylesheet" href="style.css">
+</head>
 
-<!--
-**Velasaqua/Velasaqua** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<body>
 
-Here are some ideas to get you started:
+<header class="hero">
+    <div>
+        <h1>VelasAqua</h1>
+        <p>Donde la esencia del mar se convierte en luz ✨</p>
+        <a href="#" class="btn">Crear mi vela personalizada</a>
+    </div>
+</header>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<section>
+    <h2>Velas hechas para momentos únicos</h2>
+    <p>
+        Creamos velas personalizadas inspiradas en el océano,
+        la arena y los atardeceres.
+    </p>
+</section>
+
+<section>
+    <h2>Nuestras colecciones</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🌊 Brisa Marina</h3>
+            <p>La frescura y tranquilidad del mar.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌅 Atardecer Azul</h3>
+            <p>Una vela llena de magia y calma.</p>
+        </div>
+
+        <div class="card">
+            <h3>🐚 Arena Dorada</h3>
+            <p>Elegancia inspirada en la playa.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Haz tu vela personalizada</h2>
+    <p>Cuéntanos tu idea y crearemos algo único.</p>
+    <a href="#" class="btn">Contactar</a>
+</section>
+
+<footer>
+    © VelasAqua 🌊
+</footer>
+
+</body>
+</html>
